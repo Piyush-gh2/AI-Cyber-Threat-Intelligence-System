@@ -1,0 +1,5 @@
+Multiple failed login attempts may indicate a brute force attack.
+Repeated downloads in a short time can indicate data exfiltration.
+Unusual login patterns may indicate compromised accounts.
+Blocking suspicious IP addresses reduces security risks.
+Monitoring user behavior helps detect insider threats.
